@@ -280,9 +280,11 @@ export const content = {
       bankHeading: "Bank transfer",
       bankBody:
         "No Vipps? You can also give directly to our account. Use the account number for domestic transfers, or IBAN and BIC for transfers from abroad.",
+      accountNameLabel: "Account",
       accountNumberLabel: "Account number",
       ibanLabel: "IBAN",
       bicLabel: "BIC/Swift",
+      orgNumberLabel: "Organisation number",
       copyLabel: "Copy",
       copiedLabel: "Copied",
       topDonorsLabel: "Top donations",
@@ -757,9 +759,11 @@ export const content = {
       bankHeading: "Bankoverføring",
       bankBody:
         "Har du ikke Vipps? Du kan også gi direkte til kontoen vår. Bruk kontonummeret for overføring i Norge, eller IBAN og BIC ved overføring fra utlandet.",
+      accountNameLabel: "Konto",
       accountNumberLabel: "Kontonummer",
       ibanLabel: "IBAN-nummer",
       bicLabel: "BIC/Swift",
+      orgNumberLabel: "Organisasjonsnummer",
       copyLabel: "Kopier",
       copiedLabel: "Kopiert",
       topDonorsLabel: "Største gaver",
