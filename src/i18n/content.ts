@@ -31,7 +31,7 @@ export const content = {
       closeInstagramLabel: "Follow us on Instagram",
       support: "Support us",
       metaDescription:
-        "Mariaslæen – a small, catholic, marian chapel converted from an old forge at Ledum farm along the pilgrim route in Gudbrandsdalen, Norway. Open to all visitors. Donate via Vipps.",
+        "Mariaslæen – a small, catholic, marian chapel converted from an old forge at Ledum farm along the pilgrim route in Gudbrandsdalen, Norway. Open to all visitors. Donate via Vipps or bank transfer.",
     },
     story: {
       title: "From forge to chapel",
@@ -276,13 +276,22 @@ export const content = {
       updatedLabel: "Last updated",
       vippsPrompt: "Scan to give via Vipps",
       vippsQrAlt: "Vipps QR code for donations",
+      bankDivider: "or",
+      bankHeading: "Bank transfer",
+      bankBody:
+        "No Vipps? You can also give directly to our account. Use the account number for domestic transfers, or IBAN and BIC for transfers from abroad.",
+      accountNumberLabel: "Account number",
+      ibanLabel: "IBAN",
+      bicLabel: "BIC/Swift",
+      copyLabel: "Copy",
+      copiedLabel: "Copied",
       topDonorsLabel: "Top donations",
       recentActivityLabel: "Recent activity",
       anonymousLabel: "Anonymous",
       whatItBuilds: "See what your money builds",
       backText: "Back to home",
       metaDescription:
-        "Support the catholic chapel at Mariaslæen in Gudbrandsdalen – every krone goes to the building. Donate via Vipps. No overhead, no admin.",
+        "Support the catholic chapel at Mariaslæen in Gudbrandsdalen – every krone goes to the building. Donate via Vipps or bank transfer. No overhead, no admin.",
     },
     ourlady: {
       title: "Our Lady of Gudbrandsdalen",
@@ -498,7 +507,7 @@ export const content = {
       closeInstagramLabel: "Følg oss på Instagram",
       support: "Støtt oss",
       metaDescription:
-        "Mariaslæen – et lite, katolsk, mariansk kapell omgjort fra en gammel smie på Ledum gård langs pilegrimsleden i Gudbrandsdalen. Åpent for alle besøkende. Gi via Vipps.",
+        "Mariaslæen – et lite, katolsk, mariansk kapell omgjort fra en gammel smie på Ledum gård langs pilegrimsleden i Gudbrandsdalen. Åpent for alle besøkende. Gi via Vipps eller bankoverføring.",
     },
     story: {
       title: "Fra smie til kapell",
@@ -744,13 +753,22 @@ export const content = {
       updatedLabel: "Sist oppdatert",
       vippsPrompt: "Skann for å gi via Vipps",
       vippsQrAlt: "Vipps QR-kode for donasjoner",
+      bankDivider: "eller",
+      bankHeading: "Bankoverføring",
+      bankBody:
+        "Har du ikke Vipps? Du kan også gi direkte til kontoen vår. Bruk kontonummeret for overføring i Norge, eller IBAN og BIC ved overføring fra utlandet.",
+      accountNumberLabel: "Kontonummer",
+      ibanLabel: "IBAN-nummer",
+      bicLabel: "BIC/Swift",
+      copyLabel: "Kopier",
+      copiedLabel: "Kopiert",
       topDonorsLabel: "Største gaver",
       recentActivityLabel: "Siste aktivitet",
       anonymousLabel: "Anonym",
       whatItBuilds: "Se hva pengene dine går til",
       backText: "Tilbake til forsiden",
       metaDescription:
-        "Støtt kapellet på Mariaslæen i Gudbrandsdalen – hver krone går rett til bygget. Gi via Vipps. Ingen overhead, ingen administrasjon.",
+        "Støtt kapellet på Mariaslæen i Gudbrandsdalen – hver krone går rett til bygget. Gi via Vipps eller bankoverføring. Ingen overhead, ingen administrasjon.",
     },
     ourlady: {
       title: "Vår Frue av Gudbrandsdalen",

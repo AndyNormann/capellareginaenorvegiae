@@ -1,0 +1,63 @@
+---
+interface Props {
+  accountNumberLabel: string;
+  ibanLabel: string;
+  bicLabel: string;
+  copyLabel: string;
+  copiedLabel: string;
+}
+
+const { accountNumberLabel, ibanLabel, bicLabel, copyLabel, copiedLabel } = Astro.props;
+
+const rows = [
+  { label: accountNumberLabel, value: "3626 74 97766" },
+  { label: ibanLabel, value: "NO3736267497766" },
+  { label: bicLabel, value: "SPAVNOBB" },
+];
+---
+
+<dl class="divide-y divide-secondary/10 border-y border-secondary/10 text-left">
+  {
+    rows.map((row) => (
+      <div class="flex items-center justify-between gap-3 py-3">
+        <dt class="font-label text-[10px] uppercase tracking-widest text-secondary">
+          {row.label}
+        </dt>
+        <dd class="flex items-center gap-2 min-w-0">
+          <span class="font-body text-sm text-on-surface tabular-nums tracking-wide break-all">
+            {row.value}
+          </span>
+          <button
+            type="button"
+            class="copy-button shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full text-secondary/70 hover:text-primary hover:bg-secondary/10 transition-colors"
+            data-copy={row.value.replace(/\s/g, "")}
+            aria-label={`${copyLabel}: ${row.label}`}
+          >
+            <span class="material-symbols-outlined text-base" aria-hidden="true">content_copy</span>
+          </button>
+        </dd>
+      </div>
+    ))
+  }
+</dl>
+<span class="sr-only" role="status" aria-live="polite" data-copy-status data-copied-label={copiedLabel}></span>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>(".copy-button").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const value = button.dataset.copy ?? "";
+      const status = button.closest("dl")?.parentElement?.querySelector<HTMLElement>("[data-copy-status]");
+      try {
+        await navigator.clipboard.writeText(value);
+        const icon = button.querySelector(".material-symbols-outlined");
+        if (icon) icon.textContent = "check";
+        if (status) status.textContent = `${status.dataset.copiedLabel}: ${value}`;
+        setTimeout(() => {
+          if (icon) icon.textContent = "content_copy";
+        }, 2000);
+      } catch {
+        if (status) status.textContent = value;
+      }
+    });
+  });
+</script>

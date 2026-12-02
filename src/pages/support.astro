@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import { Image } from "astro:assets";
 import vippsQr from "@assets/capella_vipps_qr.png";
+import BankDetails from "../components/BankDetails.astro";
 import { content } from "../i18n/content";
 import { fetchDonationData, formatKr } from "../lib/vipps";
 
@@ -68,6 +69,27 @@ function formatDate(iso: string, lang: string): string {
           <div class="flex flex-col items-center gap-3">
             <span class="font-label text-xs uppercase tracking-widest text-secondary">{sp.vippsPrompt}</span>
             <Image src={vippsQr} alt={sp.vippsQrAlt} class="w-32 h-32 md:w-40 md:h-40" />
+          </div>
+
+          <div class="flex items-center gap-4 my-10" aria-hidden="true">
+            <div class="flex-1 h-px bg-secondary/20"></div>
+            <span class="font-label text-xs uppercase tracking-widest text-secondary/60">{sp.bankDivider}</span>
+            <div class="flex-1 h-px bg-secondary/20"></div>
+          </div>
+
+          <div class="max-w-md mx-auto text-center">
+            <h2 class="font-headline text-xl italic text-primary mb-3">{sp.bankHeading}</h2>
+            <p class="font-body text-sm text-on-surface-variant leading-relaxed mb-5">
+              {sp.bankBody}
+            </p>
+
+            <BankDetails
+              accountNumberLabel={sp.accountNumberLabel}
+              ibanLabel={sp.ibanLabel}
+              bicLabel={sp.bicLabel}
+              copyLabel={sp.copyLabel}
+              copiedLabel={sp.copiedLabel}
+            />
           </div>
 
           {donationData.topDonors.length > 0 && (
